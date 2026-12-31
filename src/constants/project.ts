@@ -49,4 +49,13 @@ export const projectCollections: {
     link: "project/spendwise",
     showOnHome: true,
   },
+  {
+    title: "TS SAST",
+    subtitle: "Personal Project · SAST Tool",
+    description:
+      "A standalone, CLI-driven Static Application Security Testing (SAST) engine built with ts-morph to detect security vulnerabilities across TypeScript and JavaScript codebases.",
+    badges: ["Typescript", "ts-morph", "Security", "Tool"],
+    link: "project/ts-sast",
+    showOnHome: true,
+  },
 ];
